@@ -1,0 +1,48 @@
+name: Voz Paloma
+
+on:
+  push:
+    paths:
+      - "guiones/**.txt"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  voz:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalar generador de voz
+        run: pip install edge-tts
+
+      - name: Convertir guiones a voz (Paloma, +15%)
+        env:
+          ANTES: ${{ github.event.before }}
+        run: |
+          mkdir -p audios
+          cambiados=$(git diff --name-only "$ANTES" HEAD -- guiones 2>/dev/null || true)
+          for f in guiones/*.txt; do
+            [ -e "$f" ] || continue
+            n=$(basename "$f" .txt)
+            if [ ! -s "audios/$n.mp3" ] || echo "$cambiados" | grep -qxF "$f"; then
+              echo "Generando $n"
+              edge-tts --voice es-US-PalomaNeural --rate=+15% --pitch=+0Hz --volume=+0% \
+                -f "$f" --write-media "audios/$n.mp3" --write-subtitles "audios/$n.srt"
+            fi
+          done
+
+      - name: Guardar audios en el repositorio
+        run: |
+          git config user.name "voz-bot"
+          git config user.email "voz-bot@users.noreply.github.com"
+          git add audios
+          git diff --cached --quiet || (git commit -m "Audios nuevos" && git push)
