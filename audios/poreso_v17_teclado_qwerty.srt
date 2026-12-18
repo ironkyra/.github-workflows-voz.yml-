@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:03,290
+Por qué las letras del teclado no van en orden alfabético?
+
+2
+00:00:03,240 --> 00:00:07,298
+Todo viene de las máquinas de escribir de hace más de ciento cincuenta años.
+
+3
+00:00:07,298 --> 00:00:11,501
+Si escribías rápido, las barritas de las letras que estaban juntas se atoraban.
+
+4
+00:00:11,501 --> 00:00:16,314
+Entonces separaron las letras que más se usan juntas, y así nació el teclado QWERTY.
+
+5
+00:00:16,314 --> 00:00:21,366
+Las máquinas ya no se atoran, pero nos acostumbramos tanto que lo seguimos usando hasta en el celular.
+
+6
+00:00:21,366 --> 00:00:27,277
+Síguenos en Poreso Internet, en Facebook, Instagram, TikTok y YouTube, para saber el porqué de todo.
+

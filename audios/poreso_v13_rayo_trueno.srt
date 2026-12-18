@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:03,445
+Por qué primero ves el relámpago y después escuchas el trueno?
+
+2
+00:00:03,395 --> 00:00:07,722
+Los dos pasan al mismo tiempo, pero viajan a velocidades muy diferentes.
+
+3
+00:00:07,722 --> 00:00:12,267
+La luz va a unos trescientos mil kilómetros por segundo, llega casi al instante.
+
+4
+00:00:12,267 --> 00:00:17,111
+El sonido es mucho más lento: recorre más o menos un kilómetro cada tres segundos.
+
+5
+00:00:17,111 --> 00:00:22,939
+Truco: cuenta los segundos entre el rayo y el trueno, divídelos entre tres y sabrás a cuántos kilómetros cayó.
+
+6
+00:00:22,939 --> 00:00:28,850
+Síguenos en Poreso Internet, en Facebook, Instagram, TikTok y YouTube, para saber el porqué de todo.
+
